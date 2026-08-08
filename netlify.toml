@@ -1,0 +1,16 @@
+# netlify.toml — deploy settings for the lsmkv showcase site.
+#
+# This is a plain static site: there is nothing to compile, so there is no build
+# command. Netlify simply publishes the repository root, which holds index.html
+# and the assets/ folder beside it.
+
+[build]
+  publish = "."
+  command = ""
+
+# Never let the browser hold on to a stale copy of the page itself; the
+# screenshots and GIF may be re-fetched but are revalidated on every load.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

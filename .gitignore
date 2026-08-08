@@ -1,0 +1,8 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Raw screenshots dropped in with placeholder numeric names (1111.png, 222.png,
+# …). Rename them to their real names before committing.
+assets/[0-9]*.png
